@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**siddhi-jain03/siddhi-jain03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Siddhi Jain! 👋
 
-Here are some ideas to get you started:
+🎓 IT Engineering Student  
+📍 Pune, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Exploring Data Analytics and Business Intelligence.
+- Learning Java, Python and SQL.
+- Interested in Business Analytics, Technology and Web Development.
+- Building projects and continuously improving my technical skills.
+
+### Technical Skills
+- Programming: Java, C++, Python
+- Data Analytics: Excel, SQL, NumPy, Pandas, Statistics, Power BI
+- Web Development: HTML, CSS, JavaScript
+- Concepts: OOP, Data Structures, Problem Solving
+
+### Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/siddhi-jain-230310385)
+- [Portfolio](https://siddhii-portfolio.netlify.app)
+- [GitHub](https://github.com/siddhi-jain03)
